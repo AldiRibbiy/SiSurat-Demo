@@ -1,0 +1,8 @@
+PANDUAN INSTALASI SISURAT RT/RW (EDISI MANGA POP-ART NEO-BRUTALIST)
+
+1. Ekstrak folder SiSurat_RT_RW_MangaBrutalist ke C:\xampp\htdocs\
+2. Jalankan Apache dan MySQL di XAMPP Control Panel.
+3. Import database.sql ke phpMyAdmin (jika belum pernah mengimpor).
+4. Buka di browser: http://localhost/SiSurat_RT_RW_MangaBrutalist/
+5. Untuk melihat tampilan Admin RT/RW, ubah role akun Anda di tab SQL phpMyAdmin:
+   UPDATE users SET role='admin' WHERE email='email-anda@contoh.com';
